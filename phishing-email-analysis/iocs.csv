@@ -1,0 +1,9 @@
+type,value,context,verdict
+email_address,support@it-helpdesk-verify[.]example,Forged From sender address,malicious_simulated
+email_address,billing-alerts@quickmail-relay[.]example,Mismatched Reply-To address,malicious_simulated
+domain,it-helpdesk-verify[.]example,External lookalike sender domain,malicious_simulated
+domain,mail-sender-91[.]example,Return-Path envelope domain,malicious_simulated
+domain,vps-mailer-04[.]example,Relay hostname in Received and Message-ID headers,suspicious_simulated
+ipv4,203[.]0[.]113[.]45,Originating external IP in Received chain,malicious_simulated
+domain,login-verify-session[.]example,Target domain in HTML link href,malicious_simulated
+url,hxxps://login-verify-session[.]example/auth/m365?id=88412,Masked credential-harvesting URL,malicious_simulated

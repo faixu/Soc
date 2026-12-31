@@ -1,0 +1,29 @@
+Return-Path: <bounce@mail-sender-91.example>
+Received: from vps-mailer-04.example (vps-mailer-04.example [203.0.113.45])
+	by mx1.acme.example (Postfix) with ESMTPS id A1B2C3D4E5
+	for <employee@acme.example>; Thu, 31 Dec 2026 09:14:22 +0000 (UTC)
+Authentication-Results: mx1.acme.example;
+	spf=fail (mx1.acme.example: domain of bounce@mail-sender-91.example does not designate 203.0.113.45 as permitted sender) smtp.mailfrom=bounce@mail-sender-91.example;
+	dkim=none;
+	dmarc=fail action=quarantine header.from=it-helpdesk-verify.example
+From: "IT Support Desk" <support@it-helpdesk-verify.example>
+Reply-To: billing-alerts@quickmail-relay.example
+To: employee@acme.example
+Subject: URGENT: Action Required - Microsoft 365 Password Expires in 2 Hours
+Date: Thu, 31 Dec 2026 09:14:19 +0000
+Message-ID: <84920193@vps-mailer-04.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+X-Training-Note: SYNTHETIC SAMPLE FOR DEFENSIVE L1 SOC ANALYSIS ONLY
+
+<!DOCTYPE html>
+<html>
+  <body>
+    <p>Dear User,</p>
+    <p>Your Microsoft 365 password is scheduled to expire in <strong>2 hours</strong>.
+       If you do not verify your account immediately, access to your email and files will be suspended.</p>
+    <p>Please verify now:</p>
+    <p><a href="https://login-verify-session.example/auth/m365?id=88412">https://account.microsoft.example/security</a></p>
+    <p>Thank you,<br/>IT Support Desk</p>
+  </body>
+</html>
