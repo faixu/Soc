@@ -24,6 +24,7 @@ I am actively developing foundational experience with the following tools and co
 
 ## Currently Learning
 
+- **TuteDude (SOC Course):** Currently pursuing the SOC course for certification.
 - **TryHackMe:** Working through beginner defensive security and SOC fundamentals rooms.
 - **Intro to Splunk:** Practicing basic SPL searches, field filtering, and reading log events.
 - **Log & Traffic Fundamentals:** Getting comfortable reviewing Windows Event Logs, Linux commands, and packet captures in Wireshark.
